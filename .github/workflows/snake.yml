@@ -1,4 +1,4 @@
-name: Generate snake animation
+name: Update profile graphics
 
 on:
   schedule:
@@ -14,11 +14,18 @@ jobs:
   generate:
     runs-on: ubuntu-latest
     steps:
+      - uses: actions/checkout@v4
+
       - uses: Platane/snk/svg-only@v3
         with:
           github_user_name: ${{ github.repository_owner }}
           outputs: |
-            dist/github-snake-dark.svg?color_snake=ffffff&color_dots=1c1c1c,555555,888888,bbbbbb,ffffff
+            dist/github-snake-dark.svg?color_snake=#e60012&color_dots=#1c1c21,#4d0a10,#8a0010,#c00011,#ff2b3a
+
+      - run: python3 scripts/contributions.py dist
+        env:
+          GITHUB_TOKEN: ${{ secrets.GITHUB_TOKEN }}
+
       - uses: crazy-max/ghaction-github-pages@v3.1.0
         with:
           target_branch: output

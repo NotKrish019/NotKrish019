@@ -1,92 +1,74 @@
-<!-- Ink & monochrome theme, matched to the profile picture. Edit the text in [brackets]. -->
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:000000,50:2b2b2b,100:d9d9d9&height=220&section=header&text=Krish&fontSize=60&fontColor=ffffff&animation=fadeIn&fontAlignY=38&desc=AI%20%C2%B7%20Vision%20%C2%B7%20Systems&descSize=18&descColor=cccccc&descAlignY=58" alt="header" />
-
 <div align="center">
 
-[![Typing SVG](https://readme-typing-svg.demolab.com?font=Fira+Code&weight=500&size=22&pause=1000&color=E5E5E5&center=true&vCenter=true&width=520&lines=AI+%2F+ML+%26+Computer+Vision;Black.+White.+Nothing+in+between.;Building+intelligent+systems;Always+sharpening+the+blade)](https://git.io/typing-svg)
+<img src="assets/banner.jpg" width="100%" alt="Krish, AI/ML and Computer Vision: pixel collage portrait" />
 
-![Profile views](https://komarev.com/ghpvc/?username=NotKrish019&style=for-the-badge&color=1a1a1a&labelColor=000000)
-![Followers](https://img.shields.io/github/followers/NotKrish019?style=for-the-badge&color=1a1a1a&labelColor=000000)
+# Hi 👋, I'm Krish
+
+### AI / ML & Computer Vision Developer
+
+<img src="https://readme-typing-svg.demolab.com?font=JetBrains+Mono&weight=600&size=21&pause=1000&color=E60012&center=true&vCenter=true&width=620&lines=Teaching+machines+to+see;Detect.+Retrieve.+Explain.;Experiment+%E2%86%92+model+%E2%86%92+product" alt="Teaching machines to see. Detect. Retrieve. Explain." />
+
+Building intelligent systems for image analysis, network threat detection and multimodal retrieval.
+
+<img src="https://komarev.com/ghpvc/?username=NotKrish019&style=flat-square&label=PROFILE+VIEWS&color=e60012" alt="profile views" />
+
+<img src="assets/divider.svg" width="100%" alt="" />
+
+<img src="assets/h-about.svg" width="420" alt="About me" />
 
 </div>
 
----
+<img align="right" src="assets/vision.svg" width="300" alt="Pixel art eye with detection brackets" />
 
-## ▌ About me
+**Krish** here, a B.Tech Computer Science student specialising in **Data Science and Artificial Intelligence** at **SRM University, Delhi NCR** (2024–2028).
 
-- 🎓 B.Tech CSE (Data Science & AI) at **SRM University, Delhi NCR**, class of 2028
-- 👁️ Into **AI/ML and Computer Vision**: image analysis, threat detection, multimodal retrieval
-- 🏆 **Winner**, Viksit Bharat Conclave 2026 · **National Finalist**, IBM National Hackathon 2026
-- 🔨 Currently building JalDrishti, DRISHTI and BACK2U
-- 📍 Sonepat, India
+I enjoy building practical AI systems in **Python** and **PyTorch**, and taking an idea from experiment to a working product.
 
-## ▌ Tools
+Currently building **JalDrishti, DRISHTI and BACK2U**, contributing to student-led products with the **Appirates** developers team, and sharpening my **Data Structures & Algorithms** and **web development**.
 
-<div align="center">
+My goal is simple: build AI that solves **real problems** and holds up outside the notebook.
 
-![Python](https://img.shields.io/badge/Python-111111?style=for-the-badge&logo=python&logoColor=white)
-![C++](https://img.shields.io/badge/C++-111111?style=for-the-badge&logo=cplusplus&logoColor=white)
-![JavaScript](https://img.shields.io/badge/JavaScript-111111?style=for-the-badge&logo=javascript&logoColor=white)
-![PyTorch](https://img.shields.io/badge/PyTorch-111111?style=for-the-badge&logo=pytorch&logoColor=white)
-![TensorFlow](https://img.shields.io/badge/TensorFlow-111111?style=for-the-badge&logo=tensorflow&logoColor=white)
-![scikit--learn](https://img.shields.io/badge/scikit--learn-111111?style=for-the-badge&logo=scikitlearn&logoColor=white)
-![OpenCV](https://img.shields.io/badge/OpenCV-111111?style=for-the-badge&logo=opencv&logoColor=white)
-![FastAPI](https://img.shields.io/badge/FastAPI-111111?style=for-the-badge&logo=fastapi&logoColor=white)
-![React](https://img.shields.io/badge/React-111111?style=for-the-badge&logo=react&logoColor=white)
-![Node.js](https://img.shields.io/badge/Node.js-111111?style=for-the-badge&logo=nodedotjs&logoColor=white)
-![MongoDB](https://img.shields.io/badge/MongoDB-111111?style=for-the-badge&logo=mongodb&logoColor=white)
-![PostgreSQL](https://img.shields.io/badge/PostgreSQL-111111?style=for-the-badge&logo=postgresql&logoColor=white)
-![Docker](https://img.shields.io/badge/Docker-111111?style=for-the-badge&logo=docker&logoColor=white)
-![Git](https://img.shields.io/badge/Git-111111?style=for-the-badge&logo=git&logoColor=white)
-![GCP](https://img.shields.io/badge/GCP-111111?style=for-the-badge&logo=googlecloud&logoColor=white)
-![Firebase](https://img.shields.io/badge/Firebase-111111?style=for-the-badge&logo=firebase&logoColor=white)
-![Vercel](https://img.shields.io/badge/Vercel-111111?style=for-the-badge&logo=vercel&logoColor=white)
-
-</div>
-
-## ▌ Stats
+<br clear="both" />
 
 <div align="center">
 
-<img height="170" src="https://github-readme-stats.vercel.app/api?username=NotKrish019&show_icons=true&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9c9c9&icon_color=ffffff" alt="stats" />
-<img height="170" src="https://github-readme-stats.vercel.app/api/top-langs/?username=NotKrish019&layout=compact&hide_border=true&bg_color=0d1117&title_color=ffffff&text_color=c9c9c9" alt="top languages" />
+<img src="assets/h-highlights.svg" width="420" alt="Highlights" />
 
-<img src="https://streak-stats.demolab.com?user=NotKrish019&hide_border=true&background=0d1117&ring=ffffff&fire=ffffff&currStreakLabel=ffffff&sideLabels=c9c9c9&currStreakNum=ffffff&sideNums=ffffff&dates=888888" alt="streak" />
+<img src="assets/highlights.svg" width="100%" alt="Hackathon winner, IBM national finalist, 8.85M network flows analysed, 9.09 CGPA" />
+
+🥇 **Winner**, Viksit Bharat Conclave 2026, Design Hackathon · [certificate](https://drive.google.com/file/d/1hkCGxylhQX88lYLXDvEeSD0bqXUzqrpQ/view?usp=sharing)<br />
+🎖️ **National finalist**, IBM National Hackathon 2026 · [certificate](https://drive.google.com/file/d/1C3zKV5yvvCP3IA5qRjfUaBYCUzXb-z80/view?usp=sharing)<br />
+🥉 **3rd rank**, GenAI & Prompt Engineering Workshop, AILytics × HackWithIndia<br />
+⚔️ **Top 3 beginner team**, SRM Builds 6.0, Verge 2025
+
+<img src="assets/h-connect.svg" width="420" alt="Connect" />
+
+<a href="https://github.com/NotKrish019"><img src="https://skillicons.dev/icons?i=github&theme=dark" width="48" alt="GitHub" /></a>&nbsp;
+<a href="https://www.linkedin.com/in/krish-jagya-520b78354/"><img src="https://skillicons.dev/icons?i=linkedin" width="48" alt="LinkedIn" /></a>&nbsp;
+<a href="mailto:notkrish19@gmail.com"><img src="https://skillicons.dev/icons?i=gmail&theme=dark" width="48" alt="Email" /></a>
+
+<img src="assets/h-tech.svg" width="420" alt="Tech stack" />
+
+<img src="https://skillicons.dev/icons?i=py,cpp,c,js,pytorch,tensorflow,sklearn,opencv,fastapi,react,nodejs,express,mongodb,mysql,postgres,docker,git,github,gcp,firebase,vercel,postman,vscode&perline=12&theme=dark" alt="Python, C++, C, JavaScript, PyTorch, TensorFlow, scikit-learn, OpenCV, FastAPI, React, Node.js, Express, MongoDB, MySQL, PostgreSQL, Docker, Git, GitHub, Google Cloud, Firebase, Vercel, Postman, VS Code" />
+
+<img src="assets/h-projects.svg" width="420" alt="Projects" />
+
+<a href="https://github.com/NotKrish019/JalDrishti"><img src="assets/p-jaldrishti.svg" width="32%" alt="JalDrishti" /></a>
+<a href="https://github.com/NotKrish019/DRISHTI"><img src="assets/p-drishti.svg" width="32%" alt="DRISHTI" /></a>
+<a href="https://github.com/NotKrish019/BACK2U"><img src="assets/p-back2u.svg" width="32%" alt="BACK2U" /></a>
+
+[JalDrishti live site →](https://jaldrishti-sigma.vercel.app/)
+
+<img src="assets/h-stats.svg" width="420" alt="GitHub stats" />
+
+<img src="https://raw.githubusercontent.com/NotKrish019/NotKrish019/output/streak.svg" width="440" alt="Contribution totals and streaks" />
+
+<img src="assets/h-activity.svg" width="420" alt="Activity graph" />
+
+<img src="https://raw.githubusercontent.com/NotKrish019/NotKrish019/output/contributions.svg" width="100%" alt="Contributions over the last 30 days" />
+
+<img src="https://raw.githubusercontent.com/NotKrish019/NotKrish019/output/github-snake-dark.svg" width="100%" alt="Snake eating my contribution graph" />
+
+<img src="assets/divider.svg" width="100%" alt="" />
 
 </div>
-
-## ▌ Contribution Snake
-
-<div align="center">
-
-<!-- Needs the GitHub Action in .github/workflows/snake.yml. -->
-<img src="https://raw.githubusercontent.com/NotKrish019/NotKrish019/output/github-snake-dark.svg" alt="snake" />
-
-</div>
-
-## ▌ Featured Projects
-
-| Project | What it does | Stack |
-| --- | --- | --- |
-| [**JalDrishti**](https://github.com/NotKrish019/JalDrishti) · [Live](https://jaldrishti-sigma.vercel.app/) 🏆 | AI-powered digital intelligence for India's traditional water heritage: damage assessment and restoration planning via image analysis and 3D modelling. *Winner, Viksit Bharat Conclave 2026* | Python, OpenCV, YOLOv8-Seg |
-| [**DRISHTI**](https://github.com/NotKrish019/DRISHTI) 🎖️ | Real-time network threat intelligence: ML ensemble over 8.85M network flows, risk scoring, explainable evidence graphs, human-in-the-loop alerts. *National finalist, IBM National Hackathon 2026* | Python, scikit-learn, XGBoost, LightGBM, CatBoost |
-| [**BACK2U**](https://github.com/NotKrish019/BACK2U) | Multimodal lost & found platform: image-text retrieval and re-identification of the same physical item, with reranking and uncertainty calibration. | PyTorch, DINOv2, Grounding DINO, SigLIP2, FAISS, FastAPI |
-
-## ▌ Achievements
-
-- 🥇 **Winner**, Viksit Bharat Conclave 2026, Parampara to Prototype Design Hackathon, with JalDrishti ([certificate](https://drive.google.com/file/d/1hkCGxylhQX88lYLXDvEeSD0bqXUzqrpQ/view?usp=sharing))
-- 🎖️ **National-level finalist**, IBM National Hackathon 2026, with DRISHTI ([certificate](https://drive.google.com/file/d/1C3zKV5yvvCP3IA5qRjfUaBYCUzXb-z80/view?usp=sharing))
-- 🥉 3rd rank, GenAI & Prompt Engineering Workshop (AILytics × HackWithIndia), Oct 2025
-
-## ▌ Connect
-
-<div align="center">
-
-[![LinkedIn](https://img.shields.io/badge/LinkedIn-111111?style=for-the-badge&logo=linkedin&logoColor=white)](https://www.linkedin.com/in/krish-jagya-520b78354/)
-[![Email](https://img.shields.io/badge/Email-111111?style=for-the-badge&logo=gmail&logoColor=white)](mailto:notkrish19@gmail.com)
-[![JalDrishti](https://img.shields.io/badge/JalDrishti_Live-111111?style=for-the-badge&logo=vercel&logoColor=white)](https://jaldrishti-sigma.vercel.app/)
-
-</div>
-
-<img width="100%" src="https://capsule-render.vercel.app/api?type=waving&color=0:d9d9d9,50:2b2b2b,100:000000&height=100&section=footer" alt="footer" />
