@@ -9,6 +9,7 @@ import json
 import os
 import re
 import sys
+import time
 import urllib.request
 
 USER = "NotKrish019"
@@ -23,8 +24,22 @@ def fetch(url, data=None, headers=None):
 
 
 def days():
-    """Return [(date, count)] for the past year, oldest first."""
+    """Return [(date, count)] for the past year, oldest first.
+
+    Tries the API a few times, then the public page. The reason for each failure
+    is printed as a workflow warning, so it shows on the run without the full log.
+    """
     token = os.environ.get("GITHUB_TOKEN")
+    for attempt in range(3 if token else 0):
+        try:
+            return read(token)
+        except (Exception, SystemExit) as error:
+            print(f"::warning::API attempt {attempt + 1} failed: {type(error).__name__}: {error}", flush=True)
+            time.sleep(5 * (attempt + 1))
+    return read(None)
+
+
+def read(token):
     if token:
         query = ('{user(login:"%s"){contributionsCollection{contributionCalendar'
                  '{weeks{contributionDays{date contributionCount}}}}}}' % USER)
