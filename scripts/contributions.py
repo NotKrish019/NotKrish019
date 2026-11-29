@@ -1,4 +1,4 @@
-"""Draw the contribution graph and streak card as SVGs (standard library only).
+"""Draw the streak card, activity graph and contribution scan as SVGs (standard library only).
 
 In GitHub Actions it reads the GraphQL API with GITHUB_TOKEN. Without a token it
 reads the public contributions page, which is handy for local previews.
@@ -12,7 +12,7 @@ import sys
 import urllib.request
 
 USER = "NotKrish019"
-RED, INK, WHITE, GREY = "#e60012", "#0b0b0d", "#f5f2ea", "#8b8b90"
+RED, INK, WHITE, GREY = "#e60012", "#0b0b0d", "#f2efe8", "#8b8b90"
 FONT = "Impact,'Arial Narrow Bold','Arial Black',sans-serif"
 
 
@@ -72,40 +72,72 @@ def graph(data):
     line = " ".join(f"{x:.1f},{y:.1f}" for x, y in pts)
     out = [f'<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 {w} {h}" width="{w}" height="{h}">',
            f'<rect width="{w}" height="{h}" fill="{INK}"/>',
-           f'<path d="M0 0H{w}V{h}H0Z" fill="none" stroke="{RED}" stroke-width="4"/>',
-           f'<path d="M0 0H330L300 44H0Z" fill="{RED}"/>',
-           f'<text x="20" y="31" font-family="{FONT}" font-size="22" fill="{WHITE}">LAST 30 DAYS</text>']
+           f'<rect x="1" y="1" width="{w - 2}" height="{h - 2}" fill="none" stroke="{WHITE}" stroke-width="2"/>',
+           f'<path d="M0 0H250L225 42H0Z" fill="{WHITE}"/>', f'<path d="M250 0H262L237 42H225Z" fill="{RED}"/>',
+           f'<text x="20" y="29" font-family="{FONT}" font-size="21" fill="{INK}">LAST 30 DAYS</text>']
     for i in range(5):
         y = h - bottom - i / 4 * (h - top - bottom)
         out.append(f'<path d="M{left} {y:.1f}H{w - right}" stroke="#2a2a30" stroke-dasharray="4 6"/>')
         out.append(f'<text x="{left - 12}" y="{y + 4:.1f}" text-anchor="end" font-family="monospace" '
                    f'font-size="12" fill="{GREY}">{round(peak * i / 4)}</text>')
-    out.append(f'<polygon points="{left},{h - bottom} {line} {w - right},{h - bottom}" fill="{RED}" opacity="0.22"/>')
-    out.append(f'<polyline points="{line}" fill="none" stroke="{RED}" stroke-width="3" stroke-linejoin="round"/>')
+    out.append(f'<polygon points="{left},{h - bottom} {line} {w - right},{h - bottom}" fill="{WHITE}" opacity="0.14"/>')
+    out.append(f'<polyline points="{line}" fill="none" stroke="{WHITE}" stroke-width="2.5" stroke-linejoin="round"/>')
     for i, ((date, count), (x, y)) in enumerate(zip(recent, pts)):
-        out.append(f'<circle cx="{x:.1f}" cy="{y:.1f}" r="4" fill="{WHITE}"><title>{date}: {count}</title></circle>')
+        out.append(f'<rect x="{x - 3.5:.1f}" y="{y - 3.5:.1f}" width="7" height="7" fill="{WHITE}"><title>{date}: {count}</title></rect>')
         if i % 4 == 1:
             label = dt.date.fromisoformat(date).strftime("%d %b")
             out.append(f'<text x="{x:.1f}" y="{h - 18}" text-anchor="middle" font-family="monospace" '
                        f'font-size="12" fill="{GREY}">{label}</text>')
+    x, y = pts[-1]
+    out.append(f'<rect x="{x - 4.5:.1f}" y="{y - 4.5:.1f}" width="9" height="9" fill="{RED}"/>')
     return "".join(out) + "</svg>"
 
 
 def card(data):
     current, longest = streaks(data)
     total = sum(c for _, c in data)
-    out = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 440 170" width="440" height="170">',
-           f'<rect width="440" height="170" fill="{INK}"/>',
-           f'<rect x="2" y="2" width="436" height="166" fill="none" stroke="{WHITE}" stroke-width="3"/>',
-           f'<path d="M147 25V145M293 25V145" stroke="{GREY}"/>',
-           f'<circle cx="220" cy="68" r="38" fill="none" stroke="{RED}" stroke-width="7" '
-           'stroke-dasharray="210 29" transform="rotate(-70 220 68)"/>']
-    for x, value, label, note in ((74, total, "CONTRIBUTIONS", "past year"),
-                                  (220, current, "CURRENT STREAK", "days"),
-                                  (366, longest, "LONGEST STREAK", "days, past year")):
-        out.append(f'<text x="{x}" y="80" text-anchor="middle" font-family="{FONT}" font-size="34" fill="{WHITE}">{value}</text>'
-                   f'<text x="{x}" y="132" text-anchor="middle" font-family="{FONT}" font-size="15" fill="{RED}">{label}</text>'
-                   f'<text x="{x}" y="150" text-anchor="middle" font-family="sans-serif" font-size="11" fill="{GREY}">{note}</text>')
+    out = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 150" width="900" height="150">',
+           f'<rect width="900" height="150" fill="{INK}"/>',
+           f'<rect x="1" y="1" width="898" height="148" fill="none" stroke="{WHITE}" stroke-width="2"/>',
+           f'<path d="M300 28V122M600 28V122" stroke="#45454d"/>', f'<rect x="420" y="80" width="60" height="3" fill="{RED}"/>']
+    for x, value, label, note in ((150, total, "CONTRIBUTIONS", "past year"),
+                                  (450, current, "CURRENT STREAK", "days"),
+                                  (750, longest, "LONGEST STREAK", "days, past year")):
+        out.append(f'<text x="{x}" y="70" text-anchor="middle" font-family="{FONT}" font-size="46" fill="{WHITE}">{value}</text>'
+                   f'<text x="{x}" y="102" text-anchor="middle" font-family="{FONT}" font-size="17" letter-spacing="1" fill="{WHITE}">{label}</text>'
+                   f'<text x="{x}" y="122" text-anchor="middle" font-family="monospace" font-size="12" fill="{GREY}">{note}</text>')
+    return "".join(out) + "</svg>"
+
+
+def scan(data):
+    """A year of contributions in ink tones, read by a scanner that boxes the busiest day."""
+    shades = ["#1b1b1f", "#45454d", "#77777f", "#b9b6af", WHITE]
+    cell, left, top = 16, 26, 52
+    offset = (dt.date.fromisoformat(data[0][0]).weekday() + 1) % 7  # Sunday first
+    most = max(1, max(c for _, c in data))
+    out = ['<svg xmlns="http://www.w3.org/2000/svg" viewBox="0 0 900 196" width="900" height="196">',
+           '<style>.s{animation:s 6s linear infinite}@keyframes s{to{transform:translateX(848px)}}'
+           '.b{animation:b 1.2s steps(2) infinite}@keyframes b{50%{opacity:.35}}</style>',
+           f'<rect width="900" height="196" fill="{INK}"/>',
+           f'<rect x="1" y="1" width="898" height="194" fill="none" stroke="{WHITE}" stroke-width="2"/>',
+           f'<text x="26" y="31" font-family="monospace" font-size="14" fill="{WHITE}">&gt; scanning commits ... one year of ink</text>']
+    best = None
+    for i, (date, count) in enumerate(data):
+        col, row = divmod(i + offset, 7)
+        x, y = left + col * cell, top + row * cell
+        level = 0 if not count else min(4, 1 + int((count / most) ** 0.5 * 3.999))
+        out.append(f'<rect x="{x}" y="{y}" width="13" height="13" fill="{shades[level]}"><title>{date}: {count}</title></rect>')
+        if count == most and best is None:
+            best = (x, y, date, count)
+    out.append(f'<g class="s"><rect x="24" y="46" width="2" height="122" fill="{WHITE}"/>'
+               f'<rect x="10" y="46" width="14" height="122" fill="{WHITE}" opacity=".08"/></g>')
+    if best:
+        x, y, date, count = best
+        label = f"PEAK {dt.date.fromisoformat(date).strftime('%d %b')}: {count}"
+        anchor, tx = ("end", x + 18) if x > 600 else ("start", x - 5)
+        out.append(f'<rect class="b" x="{x - 5}" y="{y - 5}" width="23" height="23" fill="none" stroke="{RED}" stroke-width="2.5"/>'
+                   f'<text x="{tx}" y="182" text-anchor="{anchor}" font-family="monospace" font-size="13" fill="{WHITE}">{label}</text>'
+                   f'<path d="M{x + 6} {y + 18}V170" stroke="{RED}" stroke-dasharray="2 3"/>')
     return "".join(out) + "</svg>"
 
 
@@ -113,8 +145,7 @@ if __name__ == "__main__":
     target = sys.argv[1]
     os.makedirs(target, exist_ok=True)
     history = days()
-    for name, svg in (("contributions.svg", graph(history)), ("streak.svg", card(history))):
-        with open(os.path.join(target, name), "w", encoding="utf-8") as f:
+    for name, svg in (("contributions.svg", graph(history)), ("streak.svg", card(history)), ("scan.svg", scan(history))):
+        with open(os.path.join(target, name), "w", encoding="utf-8", newline="\n") as f:
             f.write(svg)
         print("wrote", name)
-    print("total", sum(c for _, c in history), "streaks", streaks(history))
